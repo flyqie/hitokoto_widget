@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <paths>
+        <external-files-path
+            name="files"
+            path=""/>
+        <files-path
+            name="internal_files"
+            path=""/>
+    </paths>
+</resources>

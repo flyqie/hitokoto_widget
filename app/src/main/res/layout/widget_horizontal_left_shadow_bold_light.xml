@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/widget_root_layout"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="14sp"
+        android:textColor="#fff"
+        android:gravity="left|center_vertical"
+        android:id="@+id/widget_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/default_hitokoto"
+        android:shadowColor="@color/shadowColorLight"
+        android:shadowDx="5"
+        android:shadowDy="5"
+        android:shadowRadius="3"
+        android:lineSpacingExtra="1dp"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="#fff"
+        android:gravity="right"
+        android:layout_gravity="right"
+        android:id="@+id/widget_source"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="@string/default_source"
+        android:shadowColor="@color/shadowColorLight"
+        android:shadowDx="5"
+        android:shadowDy="5"
+        android:shadowRadius="3"
+        android:lineSpacingExtra="1dp"/>
+</LinearLayout>

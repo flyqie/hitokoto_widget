@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_search"
+        android:id="@+id/action_search"
+        android:title="@string/search_title"
+        android:imeOptions="actionSearch"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="collapseActionView|ifRoom"/>
+    <item
+        android:icon="@drawable/ic_clear1"
+        android:id="@+id/action_clear"
+        android:title="@string/clear_all"
+        android:imeOptions="actionDone"
+        app:showAsAction="ifRoom"/>
+</menu>

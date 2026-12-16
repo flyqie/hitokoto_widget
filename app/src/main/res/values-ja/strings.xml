@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hitokoto Widget</string>
+    <string name="source_official">一言公式ソース</string>
+    <string name="source_local">ローカルソース</string>
+    <string name="clear_all">すべて削除</string>
+    <string name="data_manage_title_str">hitokoto(件数:%1$d)</string>
+    <string name="default_click_options_value">0</string>
+    <string name="default_gravity_value">0</string>
+    <string name="default_hitokoto">ウィジェットが無効です。もう一度配置してください</string>
+    <string name="default_shadow_value">0</string>
+    <string name="default_source">——ソース</string>
+    <string name="default_source_position_value">0</string>
+    <string name="remove_from_local_data">ローカルソースから削除</string>
+    <string name="rule_custom_multi">形式1: プレーンテキストを改行で区切る\n\n例:\n        1件目の一言の内容——ソース\n        2件目の一言の内容——ソース\n\n内容とソースは(中国語の)ダッシュ「——」で区切ります\nソースがない場合は区切り記号は不要です\n複数の一言は改行で区切ってください\nPCからコピーしたテキストはUTF-8エンコーディングを使用してください\n\n\n形式2: JSON配列形式のテキスト\n\n例:\n[ { \"hitokoto\": \"例のhitokoto1\", \"source\": \"source1\" }, { \"hitokoto\": \"例のhitokoto2\", \"source\": \"source2\" } ]\n\nJSONのキーはhitokotoとsourceです\n</string>
+    <string name="save_to_local_data">ローカルソースに保存</string>
+    <string name="search_hint">検索する一言の内容を入力してください</string>
+    <string name="search_title">検索</string>
+    <string name="test_speed_remarks">1000ms == 1s</string>
+    <string name="test_speed_result">%1$sms</string>
+    <string name="test_speed_start">テスト開始</string>
+    <string name="use_hitokoto">今すぐ適用</string>
+    <string name="use_success_msg">適用しました!</string>
+    <string name="data_manage_title_initial">hitokoto(件数:0)</string>
+    <string name="label_hitokoto">一言:</string>
+    <string name="label_source">出典:</string>
+    <string name="label_from">取得元:</string>
+    <string name="label_time">時刻:</string>
+    <string name="label_source_column">出典</string>
+    <string name="label_api">API</string>
+    <string name="label_address">アドレス</string>
+    <string name="label_speed">速度</string>
+    <string name="project_origin_notice">このプロジェクトは Coolapk の \"一言\" アプリを改変したものです</string>
+    <string name="thanks_coolapk_app">Coolapk の \"一言\" アプリ</string>
+
+    <!-- 通用操作 -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_edit">編集</string>
+    <string name="action_delete">削除</string>
+    <string name="action_refresh_success">更新しました</string>
+
+    <!-- 页面标题 -->
+    <string name="title_custom_hitokoto">カスタムHitokoto</string>
+    <string name="title_tab_add_single">1件追加</string>
+    <string name="title_tab_add_multi">複数追加</string>
+    <string name="title_manage_local_data">ローカルデータ管理</string>
+    <string name="title_edit_local_hitokoto">ローカルhitokotoを編集</string>
+    <string name="title_history">履歴</string>
+    <string name="title_history_with_count">履歴(%1$d)</string>
+    <string name="title_history_detail">履歴の詳細</string>
+    <string name="title_statistics">統計情報</string>
+    <string name="title_test_speed">API速度テスト</string>
+    <string name="title_thanks">感謝リスト</string>
+    <string name="title_share_content">共有内容</string>
+    <string name="title_first_run">ヒント</string>
+    <string name="title_clear_history">注意</string>
+    <string name="title_color_dialog">文字色を設定</string>
+    <string name="title_question_dialog">&lt;b&gt;問題が発生しました&lt;/b&gt;</string>
+    <string name="title_share_chooser">共有</string>
+    <string name="title_open_with">開くアプリを選択</string>
+
+    <!-- 布局提示与占位 -->
+    <string name="hint_share_content">共有する内容</string>
+    <string name="hint_color_value">色の値を入力(#000000~#ffffff)</string>
+    <string name="hint_custom_hitokoto">カスタムHitokotoの内容</string>
+    <string name="hint_custom_source">カスタムHitokotoのソース(任意)</string>
+    <string name="hint_custom_multi_hitokoto">複数のカスタムHitokotoの内容</string>
+    <string name="open_data_file">データファイルを開く</string>
+    <string name="custom_hitokoto_count">カスタムHitokoto数:%1$d</string>
+    <string name="custom_hitokoto_count_initial">カスタムHitokoto数:0</string>
+
+    <!-- 通用消息 -->
+    <string name="msg_import_success">%1$d件のデータをインポートしました!</string>
+    <string name="msg_hitokoto_empty">hitokotoの内容が空です!</string>
+    <string name="msg_hitokoto_exists">このhitokotoは既に存在します</string>
+    <string name="msg_hitokoto_saved">hitokotoを保存しました!</string>
+    <string name="msg_hitokoto_not_found">カスタムデータにこのhitokotoはありません</string>
+    <string name="msg_deleted">削除しました</string>
+    <string name="msg_file_not_found">(%1$s)ファイルが存在しません!</string>
+    <string name="msg_data_format_error">データ形式が正しくありません!</string>
+    <string name="msg_refresh_failed">更新に失敗しました!%1$s</string>
+    <string name="msg_custom_refresh_invalid">更新できません!カスタムhitokotoのデータ形式が正しくありません!</string>
+    <string name="custom_refresh_exception">カスタムデータの更新に失敗しました。データ形式が正しくありません</string>
+    <string name="msg_refreshing">更新中です。しばらくお待ちください</string>
+    <string name="msg_network_request_failed">ネットワークリクエストに失敗しました</string>
+    <string name="msg_success_exception">success Exception:%1$s</string>
+    <string name="msg_refresh_interval_invalid">更新間隔のパラメータが不正です。デフォルト値(10分)にリセットしました</string>
+    <string name="msg_click_hehe">ふふっ</string>
+    <string name="msg_click_fast">そのクリック速度、お見事です!</string>
+    <string name="msg_reset_success">リセットしました!</string>
+    <string name="msg_reset_failed">リセットに失敗しました!</string>
+    <string name="msg_no_crash_log">エラーログファイルが見つかりません!</string>
+    <string name="msg_color_format_invalid">色の値の形式が正しくありません!</string>
+    <string name="msg_font_size_out_of_range">フォントサイズが範囲外です</string>
+    <string name="msg_vertical_column_min">縦書きの列数は1列以上にしてください</string>
+    <string name="msg_interval_invalid_debug">intervalStr:%1$s,special:1994</string>
+    <string name="msg_refresh_interval_fallback">更新間隔のパラメータが不正です</string>
+    <string name="msg_api_exists">このAPIは既に存在します</string>
+    <string name="msg_api_saved">カスタムAPIを保存しました!</string>
+    <string name="msg_delete_io_failed">削除に失敗しました。IO書き込みに失敗しました!</string>
+    <string name="msg_delete_json_failed">削除に失敗しました。JSON解析に失敗しました!</string>
+    <string name="msg_long_press_resize">ウィジェットを長押しするとサイズを変更できます!</string>
+    <string name="msg_copied">Hitokotoをコピーしました</string>
+    <string name="msg_operation_failed">操作に失敗しました!Exception:%1$s</string>
+    <string name="msg_share_empty">共有内容を空にすることはできません</string>
+    <string name="msg_custom_content_empty">Hitokotoの内容は空にできません</string>
+    <string name="msg_custom_write_failed">カスタムhitokotoのファイル書き込みに失敗しました!</string>
+    <string name="msg_custom_format_invalid">カスタムhitokotoの形式が正しくありません!</string>
+    <string name="msg_test_running">テスト中です。完了までしばらくお待ちください!</string>
+    <string name="msg_test_cooldown">5分間に最大10回までテストできます。あと%1$d秒お待ちください</string>
+    <string name="msg_first_run">ここは設定画面のみです。ホーム画面のウィジェットがこのアプリの正しい使い方です!</string>
+    <string name="msg_clear_history_confirm">すべての履歴を削除してもよろしいですか?</string>
+    <string name="msg_clear_history_success">削除しました!</string>
+
+    <!-- 崩溃提示 -->
+    <string name="crash_app_stopped">一言が停止しました!</string>
+    <string name="crash_app_stopped_with_log">一言が停止しました!エラーログは/Android/data/com.flyqie.hitokoto_widget/files/crash/%1$sに保存されました</string>
+
+    <!-- 历史时间 -->
+    <string name="time_hours_minutes_ago">%1$d時間%2$d分前</string>
+    <string name="time_hours_ago">%1$d時間前</string>
+    <string name="time_one_second_ago">1秒前</string>
+    <string name="time_seconds_ago">%1$d秒前</string>
+    <string name="time_minutes_seconds_ago">%1$d分%2$d秒前</string>
+    <string name="time_minutes_ago">%1$d分前</string>
+
+    <!-- 统计信息 -->
+    <string name="statistics_content">更新回数:%1$d\nシングルクリック回数:%2$d\nダブルクリック回数:%3$d\n最速ダブルクリック:クリック間隔(%4$dms)\n</string>
+
+    <!-- 常见问题 -->
+    <string name="question_message">&lt;b&gt;ウィジェット一覧にこのウィジェットがありませんか?&lt;/b&gt;&lt;br&gt;一度スマートフォンを再起動してみてはいかがでしょうか...&lt;br&gt;&lt;br&gt;&lt;b&gt;初めて配置したときに無効と表示されますか?&lt;/b&gt;&lt;br&gt;一言で「今すぐ更新」を試してみてください&lt;br&gt;&lt;br&gt;&lt;b&gt;ウィジェットをクリックしても更新されませんか?&lt;/b&gt;&lt;br&gt;Wi-Fiのみで更新に設定していませんか?または通信速度が遅すぎませんか?ウィジェットを一度削除して配置し直してみてください&lt;br&gt;&lt;br&gt;&lt;b&gt;ウィジェットが自動で更新されませんか?&lt;/b&gt;&lt;br&gt;Brevent(黒域)をインストールしている場合は、一言をブロックしないようにしてから、一言で「今すぐ更新」を試してください&lt;br&gt;&lt;br&gt;&lt;b&gt;まだ解決しませんか?作者は逃げました...→_→&lt;/b&gt;</string>
+
+    <!-- 设置项 -->
+    <string name="pref_cat_extras">追加機能</string>
+    <string name="pref_cat_refresh">更新設定</string>
+    <string name="pref_cat_source">ソース設定</string>
+    <string name="pref_cat_events">イベント設定</string>
+    <string name="pref_cat_style">スタイル設定</string>
+    <string name="pref_cat_about">このアプリについて</string>
+    <string name="pref_api_test">api速度テスト</string>
+    <string name="pref_statistics">統計情報</string>
+    <string name="pref_history">履歴</string>
+    <string name="pref_share_current">現在の一言を共有</string>
+    <string name="pref_refresh_now">今すぐ更新</string>
+    <string name="pref_vibrate">更新時に振動</string>
+    <string name="pref_wifi_only">Wi-Fi接続時のみ更新</string>
+    <string name="pref_auto_refresh">自動更新</string>
+    <string name="pref_refresh_interval">カスタム更新間隔(分)</string>
+    <string name="pref_refresh_interval_dialog">更新間隔を設定(範囲:1~1440)</string>
+    <string name="pref_select_source">hitokotoソースを選択</string>
+    <string name="pref_manage_local_source">ローカルソースを管理</string>
+    <string name="pref_reset_api_config">ソース設定ファイルをリセット</string>
+    <string name="pref_open_api_config">ソース設定ファイルを開く</string>
+    <string name="pref_click_option">ウィジェットのシングルクリック操作</string>
+    <string name="pref_click_dialog">ウィジェットクリック時</string>
+    <string name="pref_double_click_enabled">ウィジェットのダブルクリックを有効にする</string>
+    <string name="pref_double_click_option">ウィジェットのダブルクリック操作</string>
+    <string name="pref_double_click_dialog">ウィジェットダブルクリック時</string>
+    <string name="pref_text_color_picker">文字色をカスタム(カラーピッカー)</string>
+    <string name="pref_text_color_hex">文字色をカスタム(色の値)</string>
+    <string name="pref_text_color_hex_dialog">文字色を設定(範囲:#000000~#ffffff)</string>
+    <string name="pref_hitokoto_text_size">hitokotoの文字サイズ</string>
+    <string name="pref_hitokoto_text_size_dialog">hitokotoの文字サイズを設定(範囲:12~25)</string>
+    <string name="pref_source_text_size">sourceの文字サイズ</string>
+    <string name="pref_source_text_size_dialog">sourceの文字サイズを設定(範囲:12~25)</string>
+    <string name="pref_hide_source">hitokotoのソースを表示しない</string>
+    <string name="pref_text_bold">文字を太字にする</string>
+    <string name="pref_shadow_effect">影の効果</string>
+    <string name="pref_convert_traditional">繁体字表示を強制する</string>
+    <string name="pref_layout_style">レイアウトスタイル</string>
+    <string name="pref_vertical_source_position">縦書きレイアウトのsource位置</string>
+    <string name="pref_vertical_column_limit">縦書きレイアウトの列数フィルター</string>
+    <string name="pref_vertical_column_limit_summary">縦書きレイアウトでhitokotoを正常に表示できる列数を設定します。この列数より多い更新結果はフィルタリングされます</string>
+    <string name="pref_vertical_column_limit_dialog">縦書きレイアウトでhitokotoを正常に表示できる列数を設定</string>
+    <string name="pref_faq">よくある質問</string>
+    <string name="pref_view_crash_log">最新のエラーログを表示</string>
+    <string name="pref_thanks_list">感謝リスト</string>
+    <string name="pref_version">バージョン:1.0.0</string>
+    <string name="pref_version_format">バージョン:%1$s</string>
+</resources>

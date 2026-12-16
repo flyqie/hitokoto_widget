@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hitokoto Widget</string>
+    <string name="source_official">一言官方源</string>
+    <string name="source_local">本地源</string>
+    <string name="clear_all">清除全部</string>
+    <string name="data_manage_title_str">hitokoto(数量:%1$d)</string>
+    <string name="default_click_options_value">0</string>
+    <string name="default_gravity_value">0</string>
+    <string name="default_hitokoto">小部件失去活性,请重新放置</string>
+    <string name="default_shadow_value">0</string>
+    <string name="default_source">——来源</string>
+    <string name="default_source_position_value">0</string>
+    <string name="remove_from_local_data">从本地源中删除</string>
+    <string name="rule_custom_multi">格式一:纯文本换行分割\n\n示例:\n        第一条一言的内容——来源\n        第二条一言的内容——来源\n\n内容和来源之间用(中文)破折号“——”分隔\n若无来源则不需要加分隔符破折号\n多条一言之间注意换行\n从PC复制的文本 需注意使用UTF-8编码\n\n\n格式二:json数组格式的文本\n\n示例:\n[ { \"hitokoto\": \"示例hitokoto1\", \"source\": \"source1\" }, { \"hitokoto\": \"示例hitokoto2\", \"source\": \"source2\" } ]\n\njson键值为hitokoto和source\n</string>
+    <string name="save_to_local_data">保存到本地源</string>
+    <string name="search_hint">请输入要查询的一言内容</string>
+    <string name="search_title">查询</string>
+    <string name="test_speed_remarks">1000ms == 1s</string>
+    <string name="test_speed_result">%1$sms</string>
+    <string name="test_speed_start">开始测速</string>
+    <string name="use_hitokoto">立即应用</string>
+    <string name="use_success_msg">嘤嘤嘤...应用成功!</string>
+    <string name="data_manage_title_initial">hitokoto(数量:0)</string>
+    <string name="label_hitokoto">一言:</string>
+    <string name="label_source">出处:</string>
+    <string name="label_from">来源:</string>
+    <string name="label_time">时间:</string>
+    <string name="label_source_column">出处</string>
+    <string name="label_api">API</string>
+    <string name="label_address">地址</string>
+    <string name="label_speed">速度</string>
+    <string name="project_origin_notice">本项目修改自酷安\"一言\"应用</string>
+    <string name="thanks_coolapk_app">酷安\"一言\"应用</string>
+
+    <!-- 通用操作 -->
+    <string name="action_ok">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_refresh_success">刷新成功</string>
+
+    <!-- 页面标题 -->
+    <string name="title_custom_hitokoto">自定义Hitokoto</string>
+    <string name="title_tab_add_single">添加一条</string>
+    <string name="title_tab_add_multi">添加多条</string>
+    <string name="title_manage_local_data">管理本地数据</string>
+    <string name="title_edit_local_hitokoto">编辑本地hitokoto</string>
+    <string name="title_history">历史记录</string>
+    <string name="title_history_with_count">历史记录(%1$d)</string>
+    <string name="title_history_detail">记录明细</string>
+    <string name="title_statistics">统计信息</string>
+    <string name="title_test_speed">API测速</string>
+    <string name="title_thanks">感谢列表</string>
+    <string name="title_share_content">分享内容</string>
+    <string name="title_first_run">提示</string>
+    <string name="title_clear_history">注意</string>
+    <string name="title_color_dialog">设置文字颜色</string>
+    <string name="title_question_dialog">&lt;b&gt;出现问题&lt;/b&gt;</string>
+    <string name="title_share_chooser">分享</string>
+    <string name="title_open_with">选择打开方式</string>
+
+    <!-- 布局提示与占位 -->
+    <string name="hint_share_content">分享的内容</string>
+    <string name="hint_color_value">输入色值(#000000~#ffffff)</string>
+    <string name="hint_custom_hitokoto">自定义Hitokoto的内容</string>
+    <string name="hint_custom_source">自定义Hitokoto的来源(可不填)</string>
+    <string name="hint_custom_multi_hitokoto">自定义多条Hitokoto的内容</string>
+    <string name="open_data_file">打开数据文件</string>
+    <string name="custom_hitokoto_count">自定义Hitokoto数量:%1$d</string>
+    <string name="custom_hitokoto_count_initial">自定义Hitokoto数量:0</string>
+
+    <!-- 通用消息 -->
+    <string name="msg_import_success">%1$d条数据导入成功!</string>
+    <string name="msg_hitokoto_empty">hitokoto内容为空!</string>
+    <string name="msg_hitokoto_exists">该hitokoto已存在</string>
+    <string name="msg_hitokoto_saved">hitokoto保存成功!</string>
+    <string name="msg_hitokoto_not_found">自定义数据中无该hitokoto</string>
+    <string name="msg_deleted">已删除</string>
+    <string name="msg_file_not_found">(%1$s)文件不存在!</string>
+    <string name="msg_data_format_error">数据格式有误!</string>
+    <string name="msg_refresh_failed">刷新失败!%1$s</string>
+    <string name="msg_custom_refresh_invalid">无法刷新!自定义hitokoto数据格式有误!</string>
+    <string name="custom_refresh_exception">刷新自定义数据失败,数据格式有误</string>
+    <string name="msg_refreshing">正在刷新，请稍候</string>
+    <string name="msg_network_request_failed">网络请求失败</string>
+    <string name="msg_success_exception">success Exception:%1$s</string>
+    <string name="msg_refresh_interval_invalid">刷新间隔参数异常,已重置为默认值(10分钟)</string>
+    <string name="msg_click_hehe">呵呵</string>
+    <string name="msg_click_fast">佩服少侠的手速</string>
+    <string name="msg_reset_success">重置成功!</string>
+    <string name="msg_reset_failed">重置失败!</string>
+    <string name="msg_no_crash_log">未发现错误日志文件!</string>
+    <string name="msg_color_format_invalid">色值格式不正确!</string>
+    <string name="msg_font_size_out_of_range">字体大小超出范围</string>
+    <string name="msg_vertical_column_min">竖排列数至少1列</string>
+    <string name="msg_interval_invalid_debug">intervalStr:%1$s,special:1994</string>
+    <string name="msg_refresh_interval_fallback">刷新间隔参数异常</string>
+    <string name="msg_api_exists">该api已存在</string>
+    <string name="msg_api_saved">自定义api保存成功!</string>
+    <string name="msg_delete_io_failed">删除失败，IO写入失败!</string>
+    <string name="msg_delete_json_failed">删除失败，json解析异常!</string>
+    <string name="msg_long_press_resize">长按小部件可调整尺寸!</string>
+    <string name="msg_copied">Hitokoto已复制</string>
+    <string name="msg_operation_failed">操作失败!Exception:%1$s</string>
+    <string name="msg_share_empty">分享内容不能为空</string>
+    <string name="msg_custom_content_empty">Hitokoto内容不能为空</string>
+    <string name="msg_custom_write_failed">自定义hitokoto写入文件失败!</string>
+    <string name="msg_custom_format_invalid">自定义hitokoto格式有误!</string>
+    <string name="msg_test_running">正在测试中,请耐心等待测速完成!</string>
+    <string name="msg_test_cooldown">5分钟内最多测速10次,还有%1$d秒冷却完毕</string>
+    <string name="msg_first_run">这里仅仅是设置界面,桌面小部件才是该应用的正确玩法!</string>
+    <string name="msg_clear_history_confirm">确定要清除全部历史记录吗?</string>
+    <string name="msg_clear_history_success">删除成功!</string>
+
+    <!-- 崩溃提示 -->
+    <string name="crash_app_stopped">一言已停止运行!</string>
+    <string name="crash_app_stopped_with_log">一言已停止运行!错误日志已保存至:/Android/data/com.flyqie.hitokoto_widget/files/crash/%1$s</string>
+
+    <!-- 历史时间 -->
+    <string name="time_hours_minutes_ago">%1$d小时%2$d分钟前</string>
+    <string name="time_hours_ago">%1$d小时前</string>
+    <string name="time_one_second_ago">1秒钟前</string>
+    <string name="time_seconds_ago">%1$d秒钟前</string>
+    <string name="time_minutes_seconds_ago">%1$d分%2$d秒前</string>
+    <string name="time_minutes_ago">%1$d分钟前</string>
+
+    <!-- 统计信息 -->
+    <string name="statistics_content">刷新次数:%1$d\n单击次数:%2$d\n双击次数:%3$d\n双击最快手速:两次点击间隔(%4$dms)\n</string>
+
+    <!-- 常见问题 -->
+    <string name="question_message">&lt;b&gt;小部件列表中不存在该小部件?&lt;/b&gt;&lt;br&gt;为什么不重启一下手机试试呢...&lt;br&gt;&lt;br&gt;&lt;b&gt;初次放置显示失去活性？&lt;/b&gt;&lt;br&gt;在一言中\"立即刷新\"一下试试&lt;br&gt;&lt;br&gt;&lt;b&gt;小部件点击不刷新了？&lt;/b&gt;&lt;br&gt;你是不是设置了仅wifi刷新？或者网速很糟糕？移除小部件后重新放置试试&lt;br&gt;&lt;br&gt;&lt;b&gt;小部件不自动刷新了?&lt;/b&gt;&lt;br&gt;如果安装了黑域请记得不要黑域一言，然后在一言中\"立即刷新\"一下&lt;br&gt;&lt;br&gt;&lt;b&gt;还没解决？作者已跑路...→_→&lt;/b&gt;</string>
+
+    <!-- 设置项 -->
+    <string name="pref_cat_extras">附加功能</string>
+    <string name="pref_cat_refresh">刷新设置</string>
+    <string name="pref_cat_source">源设置</string>
+    <string name="pref_cat_events">事件设置</string>
+    <string name="pref_cat_style">样式设置</string>
+    <string name="pref_cat_about">关于</string>
+    <string name="pref_api_test">api测速</string>
+    <string name="pref_statistics">统计信息</string>
+    <string name="pref_history">历史记录</string>
+    <string name="pref_share_current">分享当前的一言</string>
+    <string name="pref_refresh_now">立刻刷新</string>
+    <string name="pref_vibrate">刷新时震动</string>
+    <string name="pref_wifi_only">仅Wi-Fi下刷新</string>
+    <string name="pref_auto_refresh">自动刷新</string>
+    <string name="pref_refresh_interval">自定义刷新间隔(分钟)</string>
+    <string name="pref_refresh_interval_dialog">设置刷新间隔(范围:1~1440)</string>
+    <string name="pref_select_source">选择hitokoto源</string>
+    <string name="pref_manage_local_source">管理本地源</string>
+    <string name="pref_reset_api_config">重置源配置文件</string>
+    <string name="pref_open_api_config">打开源配置文件</string>
+    <string name="pref_click_option">小部件单击选项</string>
+    <string name="pref_click_dialog">当点击小部件时</string>
+    <string name="pref_double_click_enabled">启用小部件双击事件</string>
+    <string name="pref_double_click_option">小部件双击选项</string>
+    <string name="pref_double_click_dialog">当双击小部件时</string>
+    <string name="pref_text_color_picker">自定义文字颜色(拖选)</string>
+    <string name="pref_text_color_hex">自定义文字颜色(色值)</string>
+    <string name="pref_text_color_hex_dialog">设置文字颜色(范围:#000000~#ffffff)</string>
+    <string name="pref_hitokoto_text_size">hitokoto文字大小</string>
+    <string name="pref_hitokoto_text_size_dialog">设置hitokoto文字大小(范围:12~25)</string>
+    <string name="pref_source_text_size">source文字大小</string>
+    <string name="pref_source_text_size_dialog">设置source文字大小(范围:12~25)</string>
+    <string name="pref_hide_source">不显示hitokoto来源</string>
+    <string name="pref_text_bold">文字加粗</string>
+    <string name="pref_shadow_effect">阴影效果</string>
+    <string name="pref_convert_traditional">强制繁体显示</string>
+    <string name="pref_layout_style">布局样式</string>
+    <string name="pref_vertical_source_position">竖排布局source位置</string>
+    <string name="pref_vertical_column_limit">竖排布局列数过滤器</string>
+    <string name="pref_vertical_column_limit_summary">设置竖排布局hitokoto可以正常显示的列数,高于该列数的刷新结果将会被过滤</string>
+    <string name="pref_vertical_column_limit_dialog">设置竖排布局hitokoto可以正常显示的列数</string>
+    <string name="pref_faq">常见问题</string>
+    <string name="pref_view_crash_log">查看最近的错误日志</string>
+    <string name="pref_thanks_list">感谢列表</string>
+    <string name="pref_version">版本:1.0.0</string>
+    <string name="pref_version_format">版本:%1$s</string>
+</resources>

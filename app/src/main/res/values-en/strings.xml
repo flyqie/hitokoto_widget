@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hitokoto Widget</string>
+    <string name="source_official">Official Hitokoto Source</string>
+    <string name="source_local">Local Source</string>
+    <string name="clear_all">Clear All</string>
+    <string name="data_manage_title_str">hitokoto(count:%1$d)</string>
+    <string name="default_click_options_value">0</string>
+    <string name="default_gravity_value">0</string>
+    <string name="default_hitokoto">Widget inactive, please place it again</string>
+    <string name="default_shadow_value">0</string>
+    <string name="default_source">——Source</string>
+    <string name="default_source_position_value">0</string>
+    <string name="remove_from_local_data">Remove from local source</string>
+    <string name="rule_custom_multi">Format 1: plain text separated by newlines\n\nExample:\n        First hitokoto——source\n        Second hitokoto——source\n\nSeparate content and source with the (Chinese) em dash \"——\"\nIf there is no source, no separator dash is needed\nPut each hitokoto on its own line\nIf copying text from a PC, make sure to use UTF-8 encoding\n\n\nFormat 2: JSON array text\n\nExample:\n[ { \"hitokoto\": \"Example hitokoto 1\", \"source\": \"source1\" }, { \"hitokoto\": \"Example hitokoto 2\", \"source\": \"source2\" } ]\n\nJSON keys are hitokoto and source\n</string>
+    <string name="save_to_local_data">Save to local source</string>
+    <string name="search_hint">Enter hitokoto content to search</string>
+    <string name="search_title">Search</string>
+    <string name="test_speed_remarks">1000ms == 1s</string>
+    <string name="test_speed_result">%1$sms</string>
+    <string name="test_speed_start">Start Test</string>
+    <string name="use_hitokoto">Apply Now</string>
+    <string name="use_success_msg">Applied successfully!</string>
+    <string name="data_manage_title_initial">hitokoto(count:0)</string>
+    <string name="label_hitokoto">hitokoto:</string>
+    <string name="label_source">source:</string>
+    <string name="label_from">from:</string>
+    <string name="label_time">time:</string>
+    <string name="label_source_column">source</string>
+    <string name="label_api">api</string>
+    <string name="label_address">address</string>
+    <string name="label_speed">speed</string>
+    <string name="project_origin_notice">This project is modified from the Coolapk \"一言\" app</string>
+    <string name="thanks_coolapk_app">Coolapk \"一言\" app</string>
+
+    <!-- Common actions -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_refresh_success">Refreshed successfully</string>
+
+    <!-- Screen titles -->
+    <string name="title_custom_hitokoto">Custom Hitokoto</string>
+    <string name="title_tab_add_single">Add Single</string>
+    <string name="title_tab_add_multi">Add Multiple</string>
+    <string name="title_manage_local_data">Manage Local Data</string>
+    <string name="title_edit_local_hitokoto">Edit Local Hitokoto</string>
+    <string name="title_history">History</string>
+    <string name="title_history_with_count">History (%1$d)</string>
+    <string name="title_history_detail">History Details</string>
+    <string name="title_statistics">Statistics</string>
+    <string name="title_test_speed">API Speed Test</string>
+    <string name="title_thanks">Thanks</string>
+    <string name="title_share_content">Share Content</string>
+    <string name="title_first_run">Notice</string>
+    <string name="title_clear_history">Notice</string>
+    <string name="title_color_dialog">Set Text Color</string>
+    <string name="title_question_dialog">&lt;b&gt;Something Wrong&lt;/b&gt;</string>
+    <string name="title_share_chooser">Share</string>
+    <string name="title_open_with">Open with</string>
+
+    <!-- Layout hints and placeholders -->
+    <string name="hint_share_content">Content to share</string>
+    <string name="hint_color_value">Enter color value (#000000~#ffffff)</string>
+    <string name="hint_custom_hitokoto">Custom Hitokoto content</string>
+    <string name="hint_custom_source">Custom Hitokoto source (optional)</string>
+    <string name="hint_custom_multi_hitokoto">Content for multiple custom Hitokoto entries</string>
+    <string name="open_data_file">Open data file</string>
+    <string name="custom_hitokoto_count">Custom Hitokoto count: %1$d</string>
+    <string name="custom_hitokoto_count_initial">Custom Hitokoto count: 0</string>
+
+    <!-- Common messages -->
+    <string name="msg_import_success">Successfully imported %1$d entries!</string>
+    <string name="msg_hitokoto_empty">Hitokoto content is empty!</string>
+    <string name="msg_hitokoto_exists">This hitokoto already exists</string>
+    <string name="msg_hitokoto_saved">Hitokoto saved!</string>
+    <string name="msg_hitokoto_not_found">This hitokoto was not found in custom data</string>
+    <string name="msg_deleted">Deleted</string>
+    <string name="msg_file_not_found">(%1$s) file does not exist!</string>
+    <string name="msg_data_format_error">Invalid data format!</string>
+    <string name="msg_refresh_failed">Refresh failed! %1$s</string>
+    <string name="msg_custom_refresh_invalid">Unable to refresh! Invalid custom hitokoto data format!</string>
+    <string name="custom_refresh_exception">Failed to refresh custom data, invalid data format</string>
+    <string name="msg_refreshing">Refreshing, please wait</string>
+    <string name="msg_network_request_failed">Network request failed</string>
+    <string name="msg_success_exception">Success Exception:%1$s</string>
+    <string name="msg_refresh_interval_invalid">Invalid refresh interval, reset to default (10 minutes)</string>
+    <string name="msg_click_hehe">Hehe</string>
+    <string name="msg_click_fast">Impressed by your clicking speed!</string>
+    <string name="msg_reset_success">Reset succeeded!</string>
+    <string name="msg_reset_failed">Reset failed!</string>
+    <string name="msg_no_crash_log">No error log file found!</string>
+    <string name="msg_color_format_invalid">Invalid color value!</string>
+    <string name="msg_font_size_out_of_range">Font size out of range</string>
+    <string name="msg_vertical_column_min">Vertical column count must be at least 1</string>
+    <string name="msg_interval_invalid_debug">intervalStr:%1$s,special:1994</string>
+    <string name="msg_refresh_interval_fallback">Invalid refresh interval</string>
+    <string name="msg_api_exists">This API already exists</string>
+    <string name="msg_api_saved">Custom API saved!</string>
+    <string name="msg_delete_io_failed">Delete failed: I/O write failed!</string>
+    <string name="msg_delete_json_failed">Delete failed: JSON parse error!</string>
+    <string name="msg_long_press_resize">Long press the widget to resize it!</string>
+    <string name="msg_copied">Hitokoto copied</string>
+    <string name="msg_operation_failed">Operation failed! Exception:%1$s</string>
+    <string name="msg_share_empty">Share content cannot be empty</string>
+    <string name="msg_custom_content_empty">Hitokoto content cannot be empty</string>
+    <string name="msg_custom_write_failed">Failed to write custom hitokoto to file!</string>
+    <string name="msg_custom_format_invalid">Invalid custom hitokoto format!</string>
+    <string name="msg_test_running">Testing in progress, please wait for completion!</string>
+    <string name="msg_test_cooldown">Up to 10 tests per 5 minutes, please wait %1$d seconds</string>
+    <string name="msg_first_run">This is only the settings screen; the home screen widget is the proper way to use this app!</string>
+    <string name="msg_clear_history_confirm">Are you sure you want to clear all history?</string>
+    <string name="msg_clear_history_success">Deleted successfully!</string>
+
+    <!-- Crash messages -->
+    <string name="crash_app_stopped">Hitokoto Widget has stopped!</string>
+    <string name="crash_app_stopped_with_log">Hitokoto Widget has stopped! Error log saved to: /Android/data/com.flyqie.hitokoto_widget/files/crash/%1$s</string>
+
+    <!-- History time -->
+    <string name="time_hours_minutes_ago">%1$dh %2$dm ago</string>
+    <string name="time_hours_ago">%1$dh ago</string>
+    <string name="time_one_second_ago">1 second ago</string>
+    <string name="time_seconds_ago">%1$d seconds ago</string>
+    <string name="time_minutes_seconds_ago">%1$dm %2$ds ago</string>
+    <string name="time_minutes_ago">%1$dm ago</string>
+
+    <!-- Statistics -->
+    <string name="statistics_content">Refresh count: %1$d\nSingle-click count: %2$d\nDouble-click count: %3$d\nFastest double-click: interval between clicks (%4$dms)\n</string>
+
+    <!-- FAQ -->
+    <string name="question_message">&lt;b&gt;Widget missing from the widget list?&lt;/b&gt;&lt;br&gt;Why not try restarting your phone...&lt;br&gt;&lt;br&gt;&lt;b&gt;Inactive when first placed?&lt;/b&gt;&lt;br&gt;Try tapping \"Refresh Now\" in the app&lt;br&gt;&lt;br&gt;&lt;b&gt;Widget does not refresh when clicked?&lt;/b&gt;&lt;br&gt;Did you enable refresh on Wi-Fi only? Or is your connection very slow? Remove the widget and place it again&lt;br&gt;&lt;br&gt;&lt;b&gt;Widget does not auto-refresh?&lt;/b&gt;&lt;br&gt;If you use Brevent, make sure not to block Hitokoto Widget, then tap \"Refresh Now\" in the app&lt;br&gt;&lt;br&gt;&lt;b&gt;Still not fixed? The author has run away... →_→&lt;/b&gt;</string>
+
+    <!-- Preferences -->
+    <string name="pref_cat_extras">Extras</string>
+    <string name="pref_cat_refresh">Refresh Settings</string>
+    <string name="pref_cat_source">Source Settings</string>
+    <string name="pref_cat_events">Event Settings</string>
+    <string name="pref_cat_style">Style Settings</string>
+    <string name="pref_cat_about">About</string>
+    <string name="pref_api_test">API Speed Test</string>
+    <string name="pref_statistics">Statistics</string>
+    <string name="pref_history">History</string>
+    <string name="pref_share_current">Share Current Hitokoto</string>
+    <string name="pref_refresh_now">Refresh Now</string>
+    <string name="pref_vibrate">Vibrate on Refresh</string>
+    <string name="pref_wifi_only">Refresh on Wi-Fi Only</string>
+    <string name="pref_auto_refresh">Auto Refresh</string>
+    <string name="pref_refresh_interval">Custom Refresh Interval (minutes)</string>
+    <string name="pref_refresh_interval_dialog">Set Refresh Interval (range: 1~1440)</string>
+    <string name="pref_select_source">Select Hitokoto Sources</string>
+    <string name="pref_manage_local_source">Manage Local Source</string>
+    <string name="pref_reset_api_config">Reset Source Config File</string>
+    <string name="pref_open_api_config">Open Source Config File</string>
+    <string name="pref_click_option">Widget Click Action</string>
+    <string name="pref_click_dialog">When Widget Is Clicked</string>
+    <string name="pref_double_click_enabled">Enable Widget Double-Click</string>
+    <string name="pref_double_click_option">Widget Double-Click Action</string>
+    <string name="pref_double_click_dialog">When Widget Is Double-Clicked</string>
+    <string name="pref_text_color_picker">Custom Text Color (Color Picker)</string>
+    <string name="pref_text_color_hex">Custom Text Color (Hex Value)</string>
+    <string name="pref_text_color_hex_dialog">Set Text Color (range: #000000~#ffffff)</string>
+    <string name="pref_hitokoto_text_size">Hitokoto Text Size</string>
+    <string name="pref_hitokoto_text_size_dialog">Set Hitokoto Text Size (range: 12~25)</string>
+    <string name="pref_source_text_size">Source Text Size</string>
+    <string name="pref_source_text_size_dialog">Set Source Text Size (range: 12~25)</string>
+    <string name="pref_hide_source">Hide Hitokoto Source</string>
+    <string name="pref_text_bold">Bold Text</string>
+    <string name="pref_shadow_effect">Shadow Effect</string>
+    <string name="pref_convert_traditional">Force Traditional Chinese</string>
+    <string name="pref_layout_style">Layout Style</string>
+    <string name="pref_vertical_source_position">Vertical Layout Source Position</string>
+    <string name="pref_vertical_column_limit">Vertical Layout Column Filter</string>
+    <string name="pref_vertical_column_limit_summary">Set the number of columns for displaying Hitokoto in vertical layout; refresh results wider than this limit will be filtered</string>
+    <string name="pref_vertical_column_limit_dialog">Set the number of columns for displaying Hitokoto in vertical layout</string>
+    <string name="pref_faq">FAQ</string>
+    <string name="pref_view_crash_log">View Latest Error Log</string>
+    <string name="pref_thanks_list">Thanks</string>
+    <string name="pref_version">Version: 1.0.0</string>
+    <string name="pref_version_format">Version: %1$s</string>
+</resources>

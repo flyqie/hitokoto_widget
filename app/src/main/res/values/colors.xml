@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blackContent">#666</color>
+    <color name="blackHint">#999</color>
+    <color name="blackTitle">#333</color>
+    <color name="colorAccent">#ff4081</color>
+    <color name="colorAccentAlpha">#77ff4081</color>
+    <color name="colorPrimary">#3f51b5</color>
+    <color name="colorPrimaryDark">#303f9f</color>
+    <color name="shadowColor">#dd000000</color>
+    <color name="shadowColorLight">#60000000</color>
+</resources>
