@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
-    <PreferenceCategory app:title="@string/pref_cat_extras">
-        <Preference
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/pref_cat_extras">
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_api_test"
             app:key="test_speed"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_statistics"
             app:key="show_statistics"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_history"
             app:key="history_record"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_share_current"
             app:key="share_current_hitokoto"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_refresh_now"
             app:key="refresh_hitokoto"/>
-        <CheckBoxPreference
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_vibrate"
             app:key="checkbox_interesting_shake"
             app:defaultValue="false"/>
     </PreferenceCategory>
-    <PreferenceCategory app:title="@string/pref_cat_refresh">
-        <CheckBoxPreference
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/pref_cat_refresh">
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_wifi_only"
             app:key="checkbox_only_wifi"
             app:defaultValue="false"/>
-        <CheckBoxPreference
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_auto_refresh"
             app:key="checkbox_auto_refresh"
             app:defaultValue="true"/>
-        <EditTextPreference
+        <EditTextPreference app:iconSpaceReserved="false"
             app:title="@string/pref_refresh_interval"
             app:key="list_time_interval"
             app:dependency="checkbox_auto_refresh"
@@ -44,39 +44,39 @@
             app:dialogTitle="@string/pref_refresh_interval_dialog"
             android:inputType="number"/>
     </PreferenceCategory>
-    <PreferenceCategory app:title="@string/pref_cat_source">
-        <MultiSelectListPreference
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/pref_cat_source">
+        <MultiSelectListPreference app:iconSpaceReserved="false"
             app:entries="@array/list_hitokoto_from"
             app:title="@string/pref_select_source"
             app:key="set_hitokoto_from"
             app:defaultValue="@array/default_hitokoto_from_value"
             app:entryValues="@array/list_hitokoto_from_value"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_manage_local_source"
             app:key="tv_manage_hitokoto"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_reset_api_config"
             app:key="tv_reset_api_config"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_open_api_config"
             app:key="tv_open_api_config"/>
     </PreferenceCategory>
-    <PreferenceCategory app:title="@string/pref_cat_events">
-        <ListPreference
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/pref_cat_events">
+        <ListPreference app:iconSpaceReserved="false"
             app:entries="@array/list_click_options"
             app:title="@string/pref_click_option"
             app:key="list_click_option"
             app:defaultValue="@string/default_click_options_value"
             app:dialogTitle="@string/pref_click_dialog"
             app:entryValues="@array/list_click_options_value"/>
-        <CheckBoxPreference
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_double_click_enabled"
             app:key="checkbox_double_click"
             app:defaultValue="false"/>
-        <ListPreference
+        <ListPreference app:iconSpaceReserved="false"
             app:entries="@array/list_click_options"
             app:title="@string/pref_double_click_option"
             app:key="list_double_click_option"
@@ -85,61 +85,61 @@
             app:dialogTitle="@string/pref_double_click_dialog"
             app:entryValues="@array/list_click_options_value"/>
     </PreferenceCategory>
-    <PreferenceCategory app:title="@string/pref_cat_style">
-        <Preference
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/pref_cat_style">
+        <Preference app:iconSpaceReserved="false"
             app:title="@string/pref_text_color_picker"
             app:key="tv_custom_font_color"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:title="@string/pref_text_color_hex"
             app:key="edt_custom_font_color"
             app:defaultValue="#ffffff"
             app:dialogTitle="@string/pref_text_color_hex_dialog"/>
-        <EditTextPreference
+        <EditTextPreference app:iconSpaceReserved="false"
             app:title="@string/pref_hitokoto_text_size"
             app:key="edt_hitokoto_text_size"
             app:defaultValue="18"
             app:dialogTitle="@string/pref_hitokoto_text_size_dialog"
             android:inputType="number"/>
-        <EditTextPreference
+        <EditTextPreference app:iconSpaceReserved="false"
             app:title="@string/pref_source_text_size"
             app:key="edt_source_text_size"
             app:defaultValue="18"
             app:dialogTitle="@string/pref_source_text_size_dialog"
             android:inputType="number"/>
-        <CheckBoxPreference
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_hide_source"
             app:key="checkbox_not_show_source"
             app:defaultValue="false"/>
-        <CheckBoxPreference
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_text_bold"
             app:key="checkbox_text_bold"
             app:defaultValue="true"/>
-        <ListPreference
+        <ListPreference app:iconSpaceReserved="false"
             app:entries="@array/list_shadow"
             app:title="@string/pref_shadow_effect"
             app:key="list_shadow_option"
             app:defaultValue="@string/default_shadow_value"
             app:dialogTitle="@string/pref_shadow_effect"
             app:entryValues="@array/list_shadow_value"/>
-        <CheckBoxPreference
+        <CheckBoxPreference app:iconSpaceReserved="false"
             app:title="@string/pref_convert_traditional"
             app:key="checkbox_convert_traditional"
             app:defaultValue="false"/>
-        <ListPreference
+        <ListPreference app:iconSpaceReserved="false"
             app:entries="@array/list_gravity"
             app:title="@string/pref_layout_style"
             app:key="list_gravity_option"
             app:defaultValue="@string/default_gravity_value"
             app:dialogTitle="@string/pref_layout_style"
             app:entryValues="@array/list_gravity_value"/>
-        <ListPreference
+        <ListPreference app:iconSpaceReserved="false"
             app:entries="@array/list_source_position"
             app:title="@string/pref_vertical_source_position"
             app:key="list_source_position_option"
             app:defaultValue="@string/default_source_position_value"
             app:dialogTitle="@string/pref_vertical_source_position"
             app:entryValues="@array/list_source_position_value"/>
-        <EditTextPreference
+        <EditTextPreference app:iconSpaceReserved="false"
             app:title="@string/pref_vertical_column_limit"
             app:key="edt_vertical_column_adapter"
             app:summary="@string/pref_vertical_column_limit_summary"
@@ -147,24 +147,24 @@
             app:dialogTitle="@string/pref_vertical_column_limit_dialog"
             android:inputType="number"/>
     </PreferenceCategory>
-    <PreferenceCategory app:title="@string/pref_cat_about">
-    <Preference
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/pref_cat_about">
+    <Preference app:iconSpaceReserved="false"
         app:key="project_origin"
         app:persistent="false"
         app:title="@string/project_origin_notice"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_faq"
             app:key="tv_question"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_view_crash_log"
             app:key="tv_crash_path"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_thanks_list"
             app:key="tv_thanks_list"/>
-        <Preference
+        <Preference app:iconSpaceReserved="false"
             app:persistent="false"
             app:title="@string/pref_version"
             app:key="tv_version"/>
