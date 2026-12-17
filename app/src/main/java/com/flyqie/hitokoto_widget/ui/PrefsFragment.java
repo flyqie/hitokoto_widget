@@ -40,11 +40,23 @@ import com.flyqie.hitokoto_widget.widget.HitokotoWidgetProvider;
 import java.io.File;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
+import java.util.Random;
 import java.util.Set;
 import org.json.JSONException;
 import org.json.JSONObject;
 
 public class PrefsFragment extends PreferenceFragmentCompat implements SharedPreferences.OnSharedPreferenceChangeListener {
+
+    private static final String[] KAOMOJI_TOAST_MESSAGES = {
+            "(｡･ω･｡)ﾉ♡ 今天也要元气满满哦～",
+            "(ノ≧∇≦)ノ 捕捉到一只正在戳版本号的小伙伴！",
+            "(´･ω･`) 再戳就要坏掉啦……",
+            "٩(ˊᗜˋ*)و 一言不合就卖萌～",
+            "(づ｡◕‿‿◕｡)づ 给你一个爱的抱抱！",
+            "(≧▽≦) 恭喜发现隐藏彩蛋！"
+    };
+    private final Random kaomojiRandom = new Random();
 
     private CheckBoxPreference autoRefreshCheckBox;
     private Preference colorPreference;
@@ -115,7 +127,7 @@ public class PrefsFragment extends PreferenceFragmentCompat implements SharedPre
                 this.hitokotoFromPreference.setValues(filteredSources);
             }
         }
-        this.versionPreference.setTitle(getString(R.string.pref_version_format, CommonUtils.getAppVersion((Context) getActivity(), 2)));
+        updateVersionPreferenceTitle();
     }
 
     @Override
@@ -138,6 +150,17 @@ public class PrefsFragment extends PreferenceFragmentCompat implements SharedPre
         updateColorPreferenceSummary(HitokotoConfigManager.getInstance().getTextColor());
         this.hitokotoFromPreference = (MultiSelectListPreference) findPreference("set_hitokoto_from");
         this.versionPreference = findPreference("tv_version");
+        updateVersionPreferenceTitle();
+    }
+
+    private void updateVersionPreferenceTitle() {
+        if (this.versionPreference == null || getActivity() == null) {
+            return;
+        }
+        String versionName = CommonUtils.getAppVersion((Context) getActivity(), 2);
+        if (versionName != null) {
+            this.versionPreference.setTitle(getString(R.string.pref_version_format, versionName));
+        }
     }
 
     @Override
@@ -169,6 +192,10 @@ public class PrefsFragment extends PreferenceFragmentCompat implements SharedPre
                     this.versionClickCount = 1;
                 }
                 this.lastVersionClickTime = now;
+                if (this.versionClickCount == 3 && isSimplifiedChineseUser()) {
+                    String message = KAOMOJI_TOAST_MESSAGES[this.kaomojiRandom.nextInt(KAOMOJI_TOAST_MESSAGES.length)];
+                    Toast.makeText(getActivity(), message, Toast.LENGTH_LONG).show();
+                }
                 if (this.versionClickCount == 5) {
                     Toast.makeText(getActivity(), getString(R.string.msg_click_hehe), Toast.LENGTH_SHORT).show();
                 }
@@ -431,6 +458,19 @@ public class PrefsFragment extends PreferenceFragmentCompat implements SharedPre
                 })
                 .setNegativeButton(R.string.action_cancel, null)
                 .show();
+    }
+
+    private boolean isSimplifiedChineseUser() {
+        Locale locale = getResources().getConfiguration().getLocales().get(0);
+        if (!"zh".equalsIgnoreCase(locale.getLanguage())) {
+            return false;
+        }
+        String script = locale.getScript();
+        if (!TextUtils.isEmpty(script)) {
+            return !"Hant".equalsIgnoreCase(script);
+        }
+        String country = locale.getCountry();
+        return !"TW".equalsIgnoreCase(country) && !"HK".equalsIgnoreCase(country) && !"MO".equalsIgnoreCase(country);
     }
 
     public String colorToHexString(int color) {

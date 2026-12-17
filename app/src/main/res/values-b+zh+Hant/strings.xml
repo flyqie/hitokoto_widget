@@ -176,6 +176,5 @@
     <string name="pref_faq">常見問題</string>
     <string name="pref_view_crash_log">檢視最近的錯誤日誌</string>
     <string name="pref_thanks_list">感謝清單</string>
-    <string name="pref_version">版本:1.1.0</string>
     <string name="pref_version_format">版本:%1$s</string>
 </resources>

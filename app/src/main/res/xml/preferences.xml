@@ -166,7 +166,6 @@
             app:key="tv_thanks_list"/>
         <Preference app:iconSpaceReserved="false"
             app:persistent="false"
-            app:title="@string/pref_version"
             app:key="tv_version"/>
     </PreferenceCategory>
 </PreferenceScreen>

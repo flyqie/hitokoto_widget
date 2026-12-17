@@ -176,6 +176,5 @@
     <string name="pref_faq">よくある質問</string>
     <string name="pref_view_crash_log">最新のエラーログを表示</string>
     <string name="pref_thanks_list">感謝リスト</string>
-    <string name="pref_version">バージョン:1.1.0</string>
     <string name="pref_version_format">バージョン:%1$s</string>
 </resources>

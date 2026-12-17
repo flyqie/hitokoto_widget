@@ -2,7 +2,7 @@
 
 一款基于「一言」官方接口的 Android 桌面小部件应用，修改自酷安「一言」应用，并针对 Android 10+ 进行了现代化重构。
 
-> Android 10+（API 29+） · 目标/编译 Android 15（API 35） · 版本 1.1.0
+> Android 10+（API 29+） · 目标/编译 Android 15（API 35）
 
 ## 界面预览
 
@@ -193,8 +193,8 @@ base64 -w 0 release.keystore
 推送版本标签即可触发发布：
 
 ```bash
-git tag v1.1.0
-git push origin v1.1.0
+git tag vX.Y.Z
+git push origin vX.Y.Z
 ```
 
 也可以在 Actions 页面手动触发 `Release` 工作流并填写要发布的标签名。未提供上述签名环境变量时，本地执行 `assembleRelease` 会生成未签名的 `app-release-unsigned.apk`。
